@@ -1,12 +1,10 @@
-import NotesModal from "./NotePreview.client";
+import NotesModal from "./NotesModal.client";
 import { fetchNoteById } from "@/lib/api";
 import {
   dehydrate,
   HydrationBoundary,
   QueryClient,
 } from "@tanstack/react-query";
-import { Devonshire } from "next/font/google";
-
 type Props = {
   params: Promise<{ id: string }>;
 };
